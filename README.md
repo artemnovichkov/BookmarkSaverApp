@@ -1,6 +1,7 @@
 # BookmarkSaverApp
 
-iOS bookmark app generated my rork.com. Try it out here:
+iOS bookmark app generated my [rork.com](rork.com). Try it out here:
+
 https://rork.com/invite/project/5H0nS3yp2vTcQvvQh6woUfLh3gxZV0Z-
 
 ## Screenshots
